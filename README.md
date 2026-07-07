@@ -1,4 +1,4 @@
-# 🇮🇳 India States Guessing Game
+# India States Guessing Game
 
 An interactive geography game built with **Python**, **Turtle Graphics**, and **Pandas**. Inspired by the US States Game, this project lets users test their knowledge by guessing the names of Indian states and Union Territories.
 
