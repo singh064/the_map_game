@@ -1,0 +1,16 @@
+# created by virtualenv automatically
+# PyCharm
+.idea/
+
+# Virtual Environment
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Generated files
+learn.csv
+india_states_uploaded_map.csv
+india.gif
+india_states.csv
